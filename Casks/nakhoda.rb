@@ -19,15 +19,15 @@ cask "nakhoda" do
 
   # The app updates itself (Settings → Updates).
   auto_updates true
+  depends_on :macos
 
   app "Nakhoda.app"
   binary "#{appdir}/Nakhoda.app/Contents/app/resources/nk"
   binary "#{appdir}/Nakhoda.app/Contents/app/resources/nk", target: "nakhoda"
 
   # Self-signed, not notarized: without this Gatekeeper blocks the first launch.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Nakhoda.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Nakhoda.app"]
   end
 
   uninstall quit: "dev.nakhoda.app"
