@@ -4,13 +4,14 @@ Homebrew casks and formulae for apps by Haris Miftahul Hudha.
 
 ```sh
 brew tap harismiftahulhudha/tap
+brew trust harismiftahulhudha/tap   # Homebrew asks you to trust third-party taps once
 ```
 
 ## Apps
 
 | App | Install | About |
 |---|---|---|
-| **Nakhoda** (macOS, Apple Silicon & Intel) | `brew install --cask harismiftahulhudha/tap/nakhoda` | Run AI coding agents in parallel, each in its own git worktree — [nakhoda.harismiftahulhudha.co](https://nakhoda.harismiftahulhudha.co/) |
+| **Nakhoda** (macOS, Apple Silicon & Intel) | `brew install --cask nakhoda` | Run AI coding agents in parallel, each in its own git worktree — [nakhoda.harismiftahulhudha.co](https://nakhoda.harismiftahulhudha.co/) |
 
 Homebrew picks the right package for your Mac (Apple Silicon or Intel) automatically.
 
