@@ -34,8 +34,6 @@ cask "nakhoda" do
   depends_on :macos
 
   app "Nakhoda.app"
-  binary "#{appdir}/Nakhoda.app/Contents/app/resources/nk"
-  binary "#{appdir}/Nakhoda.app/Contents/app/resources/nk", target: "nakhoda"
 
   # Self-signed, not notarized: without this Gatekeeper blocks the first launch.
   postflight_steps do
@@ -54,5 +52,10 @@ cask "nakhoda" do
   caveats <<~EOS
     Nakhoda is self-signed (not notarized by Apple). This cask removes the
     quarantine flag so the app opens normally. The app keeps itself up to date.
+
+    Open Nakhoda once; it installs its command-line tools (nk, nakhoda) into
+      ~/Library/Application Support/Nakhoda/bin
+    To use them in a terminal, add that folder to your PATH, e.g. in ~/.zshrc:
+      export PATH="$PATH:$HOME/Library/Application Support/Nakhoda/bin"
   EOS
 end
