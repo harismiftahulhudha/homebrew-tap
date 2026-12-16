@@ -53,9 +53,11 @@ cask "nakhoda" do
     Nakhoda is self-signed (not notarized by Apple). This cask removes the
     quarantine flag so the app opens normally. The app keeps itself up to date.
 
-    Open Nakhoda once; it installs its command-line tools (nk, nakhoda) into
+    Open Nakhoda once: it installs its command-line tools (nk, nakhoda) into
       ~/Library/Application Support/Nakhoda/bin
-    To use them in a terminal, add that folder to your PATH, e.g. in ~/.zshrc:
-      export PATH="$PATH:$HOME/Library/Application Support/Nakhoda/bin"
+    and adds that folder to your PATH in ~/.zshrc (zsh) or ~/.bash_profile (bash).
+    Open a new terminal window and run: nk --version
+    For fish, or if nk is not found:
+      https://nakhoda.harismiftahulhudha.co/download/#path
   EOS
 end

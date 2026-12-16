@@ -20,8 +20,10 @@ Homebrew picks the right package for your Mac (Apple Silicon or Intel) automatic
 - The app is self-signed, not notarized by Apple. The cask removes the quarantine flag after installing, so it opens
   without the "unidentified developer" prompt.
 - Nakhoda updates itself (Settings → Updates). `brew upgrade --cask nakhoda` works too.
-- Open Nakhoda once and it installs its `nk` / `nakhoda` command-line tools into
-  `~/Library/Application Support/Nakhoda/bin`; add that folder to your `PATH` to use them in a terminal.
+- Open Nakhoda once: it installs its `nk` / `nakhoda` command-line tools into
+  `~/Library/Application Support/Nakhoda/bin` and adds that folder to your `PATH` in `~/.zshrc` (zsh) or
+  `~/.bash_profile` (bash). Open a new terminal and run `nk --version`. Using fish, or not found? See
+  [Set up nk in Terminal](https://nakhoda.harismiftahulhudha.co/download/#path).
 - Uninstall: `brew uninstall --cask nakhoda` (add `--zap` to also remove its data).
 
 This repository only holds install recipes; it contains no application source code.
