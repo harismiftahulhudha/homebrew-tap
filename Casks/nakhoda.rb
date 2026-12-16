@@ -24,7 +24,8 @@ cask "nakhoda" do
       build = page[/^zipUrl=Nakhoda-macos-[^-]+-(.+)\.zip$/, 1]
       next if time.nil? || build.nil?
 
-      "#{Time.at(time.to_i).utc.strftime("%Y.%m.%d.%H%M")},#{build}"
+      stamp = Time.at(time.to_i).utc.strftime("%Y.%m.%d.%H%M")
+      "#{stamp},#{build}"
     end
   end
 
