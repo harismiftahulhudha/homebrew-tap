@@ -12,10 +12,21 @@ cask "nakhoda" do
   end
 
   url "https://nakhoda.harismiftahulhudha.co/releases/Nakhoda-macos-#{arch}-#{version.csv.second}.zip"
-
   name "Nakhoda"
   desc "Run AI coding agents in parallel, each in its own git worktree"
   homepage "https://nakhoda.harismiftahulhudha.co/"
+
+  # Same manifest the app's own updater reads: version = commit time (UTC), then "<hash>-<build time>".
+  livecheck do
+    url "https://nakhoda.harismiftahulhudha.co/releases/macos-#{arch}.properties"
+    strategy :page_match do |page|
+      time = page[/^commitTime=(\d+)$/, 1]
+      build = page[/^zipUrl=Nakhoda-macos-[^-]+-(.+)\.zip$/, 1]
+      next if time.nil? || build.nil?
+
+      "#{Time.at(time.to_i).utc.strftime("%Y.%m.%d.%H%M")},#{build}"
+    end
+  end
 
   # The app updates itself (Settings → Updates).
   auto_updates true
