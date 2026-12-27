@@ -3,12 +3,12 @@ cask "nakhoda" do
   arch arm: "arm64", intel: "x64"
 
   on_arm do
-    version "2026.12.25.0226,37320dad-20261225024434"
-    sha256 "d491a1b05b812fd3218c17c1dc4604b4d79773135a9d9e6c79a7c0d662555ae6"
+    version "2026.12.27.1909,0e45eb1e-20261227191342"
+    sha256 "5821c4c23ba6f2cbc288ec4961efda7bc06e3dc5511a87bd910b18befe120217"
   end
   on_intel do
-    version "2026.12.25.0226,37320dad-20261225025343"
-    sha256 "0582ca46c2bc259a00d2cbd920715133311022666b160de55ab325fdf0cc0f09"
+    version "2026.12.27.1909,0e45eb1e-20261227192148"
+    sha256 "12f5525c1498d7d3824a08c50b3ba2af003a61e1630f31b8f5bdd717560cba36"
   end
 
   url "https://nakhoda.harismiftahulhudha.co/releases/Nakhoda-macos-#{arch}-#{version.csv.second}.zip"
