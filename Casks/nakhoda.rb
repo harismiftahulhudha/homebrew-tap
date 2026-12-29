@@ -3,12 +3,12 @@ cask "nakhoda" do
   arch arm: "arm64", intel: "x64"
 
   on_arm do
-    version "2026.12.27.1909,0e45eb1e-20261227191342"
-    sha256 "5821c4c23ba6f2cbc288ec4961efda7bc06e3dc5511a87bd910b18befe120217"
+    version "2026.12.29.1734,d8e461f5-20261229175644"
+    sha256 "c4fdd551878ef06b7e07ac11b8a0edd25f7875f45d0fd1764d8415fd8df5c460"
   end
   on_intel do
-    version "2026.12.27.1909,0e45eb1e-20261227192148"
-    sha256 "12f5525c1498d7d3824a08c50b3ba2af003a61e1630f31b8f5bdd717560cba36"
+    version "2026.12.29.1734,d8e461f5-20261229180341"
+    sha256 "4ca95743a8170c63168f31e936a0c41a1d076ce20c50d169f4507666923b20e6"
   end
 
   url "https://nakhoda.harismiftahulhudha.co/releases/Nakhoda-macos-#{arch}-#{version.csv.second}.zip"
@@ -55,8 +55,8 @@ cask "nakhoda" do
 
     Open Nakhoda once: it installs its command-line tools (nk, nakhoda) into
       ~/Library/Application Support/Nakhoda/bin
-    and adds that folder to your PATH in ~/.zshrc (zsh) or ~/.bash_profile (bash).
-    Open a new terminal window and run: nk --version
+    and asks whether to add that folder to your PATH (one line in ~/.zshrc for zsh,
+    ~/.bash_profile for bash). You can change it later in Settings > General.
     For fish, or if nk is not found:
       https://nakhoda.harismiftahulhudha.co/download/#path
   EOS
