@@ -27,3 +27,9 @@ Homebrew picks the right package for your Mac (Apple Silicon or Intel) automatic
 - Uninstall: `brew uninstall --cask nakhoda` (add `--zap` to also remove its data).
 
 This repository only holds install recipes; it contains no application source code.
+
+## Nakhoda for Linux: signing key
+
+Linux packages are signed with [nakhoda-linux-key.asc](nakhoda-linux-key.asc), fingerprint
+`1A18 FA3B B40D 53D9 EF19 6E7F 17C6 4DF6 3BE1 6B0F`.
+How to check a package: [Download page](https://nakhoda.harismiftahulhudha.co/download/#linux).
